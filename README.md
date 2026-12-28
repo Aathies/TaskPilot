@@ -14,8 +14,7 @@ An AI-powered goal planning and task automation platform.
 - Node.js + Express
 - MongoDB
 - Gemini API
-*aathies*
-**Aathies**
+
 
 
   ## Development Roadmap
